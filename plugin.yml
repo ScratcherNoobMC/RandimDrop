@@ -1,0 +1,14 @@
+name: RandimDrop
+version: 1.0
+main: com.scratchernoobyt.randomdrop.Main
+api-version: 1.21
+commands:
+  randimdrop:
+    description: "Comando principal del Plugin."
+    usage: "/randimdrop"
+    permission: randimdrop.usar
+    permission-message: "El control de RandimDrop no es tuyo."
+permissions:
+  randimdrop.usar:
+    description: "Permite el uso del comando RandimDrop."
+    default: op
